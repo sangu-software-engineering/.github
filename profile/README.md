@@ -17,7 +17,7 @@ Course materials for **Software Engineering**, a 6 ECTS course for computer scie
 9. [Architecture and component interactions](https://sangu-software-engineering.github.io/#week-09)
 10. [Secure and responsible software construction](https://sangu-software-engineering.github.io/#week-10)
 11. [Runtime environments, Docker, and deployment modelling](https://sangu-software-engineering.github.io/#week-11)
-12. [Delivery pipelines with Docker Compose](https://sangu-software-engineering.github.io/#week-12)
+12. [Docker Compose and multi-container applications](https://sangu-software-engineering.github.io/#week-12)
 13. [Logging, observability, maintenance, and integrated review](https://sangu-software-engineering.github.io/#week-13)
 
 Lessons appear on the website as they are published. The website's [About page](https://sangu-software-engineering.github.io/about/) covers learning outcomes, prerequisites, what to install, and recommended reading.
